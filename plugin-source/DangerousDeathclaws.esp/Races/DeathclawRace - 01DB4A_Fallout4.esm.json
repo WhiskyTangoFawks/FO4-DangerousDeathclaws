@@ -168,17 +168,6 @@
     {
       "AttackData": {
         "DamageMult": 1.0,
-        "Chance": 0.5,
-        "Spell": "05E1C9:Fallout4.esm",
-        "StrikeAngle": 35.0,
-        "ActionPointsMult": 1.0
-      },
-      "AttackEvent": "meleeattackStartLeft",
-      "RequiredSlot": "013F43:Fallout4.esm"
-    },
-    {
-      "AttackData": {
-        "DamageMult": 1.0,
         "Spell": "05E1C9:Fallout4.esm",
         "AttackAngle": -85.0,
         "StrikeAngle": 110.0,
@@ -270,6 +259,17 @@
       },
       "AttackEvent": "meleeAttackStartRightSideSwipeStart",
       "RequiredSlot": "013F42:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "Spell": "05E1C9:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeattackStartLeft",
+      "RequiredSlot": "013F43:Fallout4.esm"
     }
   ],
   "BodyData": {
