@@ -6,3 +6,5 @@
 !/plugin-source/**
 !/Dangerous\ Deathclaws.manifest.json
 !/README.md
+!/.github/
+!/.github/**
